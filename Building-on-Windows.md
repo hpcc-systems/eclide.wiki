@@ -55,7 +55,7 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
         mkdir eclide
         cd eclide
 
-###Generate GraphControl make files
+###Generate the eclide project files
 * Open a "git bash" shell:
 
         cd ~/git/build/eclide
