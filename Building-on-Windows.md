@@ -39,18 +39,20 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
         git checkout candidate-6.0.0
         cd ..
 
-###eclide candidate-6.0.0
+###eclide candidate-6.2.0
 * Open a "git bash" shell:
 
         cd ~/git
         git clone https://github.com/hpcc-systems/eclide.git
         cd eclide
-        git checkout candidate-6.0.0
+        git checkout candidate-6.2.0
         cd ..
 
 ###Create build folder
 * Open a "git bash" shell:
 
+        cd ~/git
+        mkdir build
         cd ~/git/build
         mkdir eclide
         cd eclide
