@@ -4,7 +4,7 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
 
 ##Download and build
 
-###gsoap v2.7.15
+###gsoap v2.8.36
 * Download the sources from:  
   * [download page](http://sourceforge.net/projects/gsoap2/files/gSOAP/gSOAP%202.7.15%20stable/) 
   * [direct link](http://sourceforge.net/projects/gsoap2/files/gSOAP/gSOAP%202.7.15%20stable/gsoap_2.7.15.tar.gz/download)
