@@ -70,8 +70,8 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
         cmake --build . --config RelWithDebInfo -- -m
 
 ## Post Build
-* copy %UserProfile%\git\build\GraphControl\bin\HPCCSystemsGraphViewControl\RelWithDebInfo\npHPCCSystemsGraphViewControl.dll to %UserProfile%\git\build\eclide\bin\RelWithDebInfo
-* copy %UserProfile%\git\eclide\docs\* to %UserProfile%\git\build\eclide\bin\RelWithDebInfo
+* copy ```%UserProfile%\git\build\GraphControl\bin\HPCCSystemsGraphViewControl\RelWithDebInfo\npHPCCSystemsGraphViewControl.dll``` to ```%UserProfile%\git\build\eclide\bin\RelWithDebInfo```
+* copy ```%UserProfile%\git\eclide\docs\*``` to ```%UserProfile%\git\build\eclide\bin\RelWithDebInfo```
 
 ## Finally
-* You should now be able to launch %UserProfile%\git\build\eclide\bin\RelWithDebInfo\eclide.exe
+* You should now be able to launch ```%UserProfile%\git\build\eclide\bin\RelWithDebInfo\eclide.exe```
