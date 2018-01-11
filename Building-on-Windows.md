@@ -60,8 +60,9 @@ _For IDE >= 7.0.0 you should use Scintilla v3.7.6_
         cd eclide
 
 ### CMake (if you do not have it already)
+* [download page](https://cmake.org/download/) 
 * Download the sources from:  
-  * [direct link](https://cmake.org/download/)
+  * [direct link](https://cmake.org/files/v3.10/cmake-3.10.1-win32-x86.msi)
 * Run the installer
 
 ### Generate the eclide project files
