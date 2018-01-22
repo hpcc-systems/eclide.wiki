@@ -8,12 +8,7 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
 * Download the sources from:  
   * [download page](https://sourceforge.net/projects/gsoap2/files/latest/download/) 
   * [direct link](https://sourceforge.net/projects/gsoap2/files/oldreleases/gsoap_2.8.15.zip/download)
-* Copy the download to your development folder (~/git)
-* Open a "git bash" shell:
-
-        cd ~/git
-        tar xf gsoap_2.7.15.tar.gz
-        rm gsoap_2.7.15.tar.gz
+* Copy the download to your development folder and unzip (~/git)
 
 ### scintilla v3.0.3 / v3.7.6
 _For IDE >= 7.0.0 you should use Scintilla v3.7.6_
