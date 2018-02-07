@@ -10,11 +10,10 @@ Build the GraphControl:  [GraphControl Wiki - Building on Windows](https://githu
   * [direct link](https://sourceforge.net/projects/gsoap2/files/oldreleases/gsoap_2.8.15.zip/download)
 * Copy the download to your development folder and unzip (~/git)
 
-### scintilla v3.0.3 / v3.7.6
-_For IDE >= 7.0.0 you should use Scintilla v3.7.6_
+### scintilla v3.0.3 (IDE < 7.0.0)
+_No longer needed for IDE >= 7.0.0_
 * Download the sources from:  
   * [v3.0.3](http://sourceforge.net/projects/scintilla/files/SciTE/3.0.3/scite303.zip/download?use_mirror=iweb&download=)
-  * [v3.7.6](http://www.scintilla.org/scintilla376.zip)
 * Copy the "scintilla" folder from the zip file to your development folder (~/git)
 
 ### wtl v9.1.5321
